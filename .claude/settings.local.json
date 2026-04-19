@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//z/Documents/Arduino/Poke_Trainer/Poke_Trainer/src/Screens/**)",
+      "Read(//z/Documents/Arduino/MiniLB/MiniLB/src/**)"
+    ]
+  }
+}
